@@ -1,0 +1,16 @@
+Thanks for checking out this wiki.
+
+We're experimenting with how we can share information between our organizers and other groups that are interested in organizing events.  This is a work-in-progress, and we're not claiming to have all the answers.  This is just what has worked for us.
+
+Thanks!
+
+==Events==
+* [[Barcamp]]
+
+==History==
+* [[Founding of Techyizu]]
+
+
+
+[[Category: Events]]
+
