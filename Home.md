@@ -9,5 +9,5 @@ We organize community events including:
 * [[Demo Day]] - Showcasing startups
 * [[Hackyizu]] Hackathon - Build something cool
 
-!(https://github.com/unicorn.png)
 
+![Unicorn](https://github.com/unicorn.png)
