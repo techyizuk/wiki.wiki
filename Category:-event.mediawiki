@@ -1,4 +1,3 @@
-Does this work?
+Does this category thing work at all?
 
-Will this show all of the events with this category?
-
+[[Category: Event]]
