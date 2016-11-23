@@ -1,3 +1,3 @@
-* [http://techyizu.org](Techyizu.org)
-* [http://meetup.com/techyizu](Techyizu Meetup Group)
-* [http://eepurl.com/cUNRY](Techyizu Mailing List)
+* [Techyizu.org](http://techyizu.org)
+* [Techyizu Meetup Group](http://meetup.com/techyizu)
+* [Techyizu Mailing List](http://eepurl.com/cUNRY)
